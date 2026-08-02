@@ -1,0 +1,27 @@
+{
+  "name": "Maison Solène",
+  "short_name": "Solène",
+  "description": "Conceptual portfolio landing page for a French non-alcoholic botanical aperitif.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#121807",
+  "theme_color": "#121807",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
